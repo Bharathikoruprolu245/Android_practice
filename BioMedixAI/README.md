@@ -164,8 +164,3 @@ The Kotlin backend was checked against the Python implementation, scikit-learn a
 
 [Open Targets Platform](https://platform.opentargets.org/), [STRING](https://string-db.org/), [RCSB PDB](https://www.rcsb.org/), [NCBI E-utilities](https://www.ncbi.nlm.nih.gov/books/NBK25501/), [fpocket](https://github.com/Discngine/fpocket), scikit-learn, networkx, Spring Boot, Jetpack Compose.
 
-## Authors and licence
-
-- Author: `<your name>`, B.Tech CSE (Biosciences), Centurion University of Technology and Management
-- Guide: `<guide name>`
-- Licence: `<choose one, e.g. MIT, and add a LICENSE file>`
